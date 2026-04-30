@@ -1,0 +1,25 @@
+{
+  "name": "construction-safety-frontend",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "serve": "vue-cli-service serve",
+    "build": "vue-cli-service build",
+    "lint": "vue-cli-service lint"
+  },
+  "dependencies": {
+    "vue": "^2.6.14",
+    "vue-router": "^3.5.3",
+    "vuex": "^3.6.2",
+    "element-ui": "^2.15.13",
+    "axios": "^1.4.0",
+    "echarts": "^5.4.3",
+    "dayjs": "^1.11.9"
+  },
+  "devDependencies": {
+    "@vue/cli-service": "^4.5.19",
+    "vue-template-compiler": "^2.6.14",
+    "sass": "^1.63.6",
+    "sass-loader": "^10.4.1"
+  }
+}
